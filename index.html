@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gracias, Julieta</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="theme-color" content="#1f2937" />
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="top">
+        <div class="dot" aria-hidden="true"></div>
+        <h1 class="title">Gracias</h1>
+        <p class="subtitle">Para <strong id="friend">Julieta</strong></p>
+      </header>
+
+      <section class="card" aria-live="polite">
+        <div class="content" id="content"></div>
+
+        <div class="hint">
+          <span>← →</span> para avanzar · <kbd>Enter</kbd> para reproducir texto ·
+          <kbd>Espacio</kbd> para resaltar
+        </div>
+
+        <nav class="controls">
+          <button id="prev" class="btn" aria-label="Anterior">←</button>
+          <button id="play" class="btn primary" aria-label="Mostrar/ocultar">Mostrar</button>
+          <button id="next" class="btn" aria-label="Siguiente">→</button>
+        </nav>
+      </section>
+
+      <footer class="foot">
+        <small>No suelo decir estas cosas, pero hoy sí.</small>
+      </footer>
+    </main>
+
+    <canvas id="bg"></canvas>
+    <script src="script.js"></script>
+  </body>
+</html>
+
